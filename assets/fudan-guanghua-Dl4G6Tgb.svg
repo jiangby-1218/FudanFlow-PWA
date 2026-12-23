@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 176">
+  <defs>
+    <linearGradient id="facade" x2="1" y2="1">
+      <stop stop-color="#e2dfd8"/><stop offset=".45" stop-color="#cbc9c3"/><stop offset="1" stop-color="#bcbebc"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#7893a8"/><stop offset=".4" stop-color="#567990"/><stop offset="1" stop-color="#3e627e"/>
+    </linearGradient>
+    <radialGradient id="light-halo">
+      <stop stop-color="#edf4fa" stop-opacity=".55"/><stop offset=".3" stop-color="#c1d8ee" stop-opacity=".13"/><stop offset="1" stop-color="#c1d8ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bloom" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.5"/></filter>
+    <!-- Even blue-gray glazing and pale mullions follow the official campus photo. -->
+    <pattern id="grid" width="6" height="4.5" patternUnits="userSpaceOnUse">
+      <rect width="6" height="4.5" fill="#ccd1d2"/>
+      <path d="M.45.35h5.1v3.8H.45z" fill="url(#glass)"/>
+      <path d="M3 .35v3.8" stroke="#aabcc8" stroke-width=".25"/>
+    </pattern>
+    <g id="tower">
+      <path d="M0 133V30l8-18h40l8 18v103z" fill="url(#facade)"/>
+      <path d="M47 13l9 17v103H45z" fill="#acb2b5"/>
+      <path d="M8 30h37v78H8z" fill="url(#grid)"/>
+      <path d="M10 15h36v12H10zM9 112h36v22H9z" fill="#4c626f"/>
+      <path d="M12 13v15m8-15v15m8-15v15m8-15v15m8-15v15M12 111v22m8-22v22m8-22v22m8-22v22m8-22v22" stroke="#e8e5dd" stroke-width="2"/>
+      <path d="M7 12h42M7 29h40M7 109h40" fill="none" stroke="#e6edf2" stroke-width="2" opacity=".22" filter="url(#bloom)"/>
+      <path d="M7 12h42M7 29h40M7 109h40" stroke="#eeeae0" stroke-width="1.5"/>
+      <path d="M2 32v100M47 32v100" stroke="#e0ded6" stroke-width=".8"/>
+      <path d="M28 0v10m-4 0h8" stroke="#edf6ff" stroke-width="1.2"/>
+    </g>
+    <g id="glint">
+      <circle r="8" fill="url(#light-halo)"/>
+      <path d="M0-4 .6-.6 4 0 .6.6 0 4-.6.6-4 0-.6-.6Z" fill="#f4f6f6"/>
+    </g>
+  </defs>
+  <ellipse cx="200" cy="151" rx="116" ry="21" fill="url(#light-halo)" opacity=".3"/>
+  <path d="M30 84h45m-23-8h40m218-13h43m-31 8h64M92 40h18m180 56h30" fill="none" stroke="#a7bddb" stroke-linecap="round" stroke-opacity=".65"/>
+  <path d="M82 111h235v30H82z" fill="#c6c7c2"/>
+  <path d="M90 116h222v25H90z" fill="url(#grid)"/>
+  <path d="M160 81h83v58h-83z" fill="url(#facade)"/>
+  <path d="M163 86h76v49h-76z" fill="url(#grid)"/>
+  <path d="M161 82h82M166 84v21m11-21v21m11-21v21m11-21v21m11-21v21m11-21v21m11-21v21m-71 1h80" stroke="#dedcd5" stroke-width="2"/>
+  <use href="#tower" x="113" y="7"/>
+  <use href="#tower" x="232" y="7"/>
+  <path d="M106 134h190v21H106z" fill="#526b78"/>
+  <path d="M105 135h192m-185 0v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20m15-20v20" stroke="#e1dfd6" stroke-width="2"/>
+  <path d="M106 135h190M111 154h181" stroke="#e7edf0" stroke-width="2" opacity=".2" filter="url(#bloom)"/>
+  <path d="M103 155h196l18 9H85z" fill="#c7cdd3"/>
+  <path d="M96 158h209m-215 3h221" stroke="#9eabc0" stroke-width="1.2"/>
+  <path d="M104 156h194" stroke="#e7e4dc" stroke-width="1.2"/>
+  <use href="#glint" transform="translate(122 19) scale(.45)" opacity=".7"/>
+  <use href="#glint" transform="translate(279 36) scale(.4)" opacity=".65"/>
+  <use href="#glint" transform="translate(202 83) scale(.4)" opacity=".65"/>
+  <path d="M0 167c52-14 92-11 152 0 55 9 131-16 248-4v13H0z" fill="#567865"/>
+  <path d="M0 175c84-12 125 4 191 1 94-3 136-11 209-8v8H0z" fill="#8ba680"/>
+  <path d="M49 165v-20m302 19v-22" stroke="#efd9b3" stroke-width="2"/>
+  <path d="M49 135c-16 0-16 19 0 19s16-19 0-19m302-4c-17 0-17 22 0 22s17-22 0-22" fill="#72917b"/>
+</svg>
